@@ -1,10 +1,2 @@
-== Regla GCN001 ==
-'''Sinopsis:''' Al desarrollar aplicaciones se debe usar las siguientes herramientas.
-
-'''Lenguaje:''' [[Category:General]] General.
-
-'''Nivel:''' [[Category:8]] 8.
-
-'''Categoría:''' [[Category:Configuración]] Configuración.
-
-'''Descripción:''' 
+# Ejemplo de NodeJS
+Ejemplos de uso de un Servicio Rest con NodeJS usando MongoDB con motor de base de datos.
